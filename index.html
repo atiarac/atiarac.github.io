@@ -2,9 +2,9 @@
 layout: base
 menu: inicio
 ---
-{% if site.posts.size == 0 %}<p>Fotos aleatórias e de viagem, com um pouco de detalhe em texto.</p>{% endif %}
+<h1 class="so-leitor">{{ site.title }}</h1>
+<p>{{ site.description }}</p>
 {% assign grupos = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
-<ul>{% for g in grupos %}{% assign d = g.items[0].date %}{% assign m = d | date: "%-m" | plus: 0 %}<li><a href="#m{{ g.name }}">{{ site.meses[m] }} {{ d | date: "%Y" }}</a></li>{% endfor %}</ul>
 {% for g in grupos %}{% assign d = g.items[0].date %}{% assign m = d | date: "%-m" | plus: 0 %}
 <h2 id="m{{ g.name }}">{{ site.meses[m] }} {{ d | date: "%Y" }}</h2>
 {% for p in g.items %}<article>

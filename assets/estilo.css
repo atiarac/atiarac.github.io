@@ -44,3 +44,6 @@ footer{margin-top:72px;border-top:2px solid;padding-top:20px}footer a{display:in
 .rolo figure.perto{display:block;padding:0;overflow:auto;overscroll-behavior:contain;cursor:grab;user-select:none;-webkit-user-select:none}
 .rolo figure.perto.arrasta{cursor:grabbing}
 .rolo figure.perto img{max-width:none;max-height:none;margin:0;cursor:inherit}
+
+/* titulo so para leitores de tela */
+.so-leitor{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
