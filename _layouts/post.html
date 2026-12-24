@@ -1,0 +1,9 @@
+---
+layout: base
+---
+<h1>{{ page.title }}</h1>
+{% assign m = page.date | date: "%-m" | plus: 0 %}<p>{{ page.date | date: "%-d" }} de {{ site.meses[m] | downcase }} de {{ page.date | date: "%Y" }}{% if page.lugar %}, {{ page.lugar }}{% endif %}</p>
+{% include post.html post=page %}
+{{ content }}
+{% include carimbo.html %}
+<p><a href="{{ '/' | relative_url }}">Voltar ao diário</a></p>

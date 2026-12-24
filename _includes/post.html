@@ -1,0 +1,2 @@
+{% assign p = include.post %}{% if p.foto %}<div class="foto{% if p.vertical %} alta{% endif %}">{% include foto.html arquivo=p.foto alt=p.descricao grupo=p.url %}</div>{% endif %}
+{% if p.fotos %}<div class="foto"><div class="fila">{% for f in p.fotos %}{% include foto.html arquivo=f alt=p.descricao grupo=p.url %}{% endfor %}</div></div>{% endif %}

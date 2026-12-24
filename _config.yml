@@ -1,0 +1,20 @@
+# Dados do site. Troque aqui e o site inteiro muda.
+title: Atiara
+description: Fotos de viagem, em tamanho grande, e alguns textos soltos.
+lang: pt-BR
+timezone: America/Sao_Paulo
+meses: ["", Janeiro, Fevereiro, Março, Abril, Maio, Junho, Julho, Agosto, Setembro, Outubro, Novembro, Dezembro]
+
+# Daqui para baixo não precisa mexer.
+baseurl: ""
+permalink: /:year/:month/:title/
+collections:
+  albuns:
+    output: true
+    permalink: /albuns/:name/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, menu: inicio }
+  - scope: { path: "", type: albuns }
+    values: { layout: album, menu: albuns }
+exclude: [LEIA-ME.md, modelos, fotos/leia.txt]
