@@ -1,11 +1,6 @@
 ---
 title: "As flores de cerejeira"
-linhas:
-  - [flores-01.jpg]
-  - [flores-02.jpg, flores-03.jpg]
-  - [flores-04.jpg, flores-05.jpg]
-  - [flores-06.jpg, flores-07.jpg]
-  - [flores-08.jpg]
+fotos: [flores-01.jpg, flores-02.jpg, flores-03.jpg, flores-04.jpg, flores-05.jpg, flores-06.jpg, flores-07.jpg, flores-08.jpg]
 descricoes:
   flores-01.jpg: "Flor rosa aberta e botões em um galho, com céu azul desfocado ao fundo"
   flores-02.jpg: "Botões cor-de-rosa agrupados na ponta de um galho"

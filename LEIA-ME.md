@@ -18,8 +18,7 @@ Escreva aqui.
 ```
 
 Foto em pé: acrescente a linha `vertical: true`. Só texto: apague a linha `foto`.
-Muitas fotos: use `linhas`, com uma lista por fileira, como em `_posts/2026-03-12-as-flores-de-cerejeira.md`.
-Várias fotos lado a lado: no lugar de `foto`, use `fotos: [a.jpg, b.jpg, c.jpg]`.
+Várias fotos: no lugar de `foto`, use `fotos: [a.jpg, b.jpg, c.jpg]`. A primeira aparece grande, e as outras, menores embaixo dela.
 Em `lugar`, coloque a cidade; em `viagem`, o título do grupo em Places, como `viagem: "Japão 2026"`.
 
 ## Qualidade original

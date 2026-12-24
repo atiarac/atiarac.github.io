@@ -3,7 +3,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;padding:clamp(20px,4vw,48px) clamp(16px,3vw,40px) 40px;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 Helvetica,Arial,sans-serif;overflow-x:clip}
-main,footer,header{max-width:1160px}
+main,header{max-width:1040px}
 h1,h2{font-size:clamp(1.75rem,3.4vw,2.125rem);line-height:1.15;margin:0 0 .6em}h2{margin-top:2.6em}
 p,ul{max-width:42rem;margin:0 0 1.1em}ul{padding-left:1.4em}li{margin-bottom:.35em}
 a{color:inherit;text-underline-offset:.2em}a:hover{background:var(--ink);color:var(--bg)}small{font-size:.9375rem}
@@ -12,12 +12,15 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 button.f{display:block;width:100%;cursor:zoom-in}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}h1:focus{outline:0}[hidden]{display:none!important}
 .foto{margin:28px 0 24px}.alta{max-width:760px}
-.fila{display:flex;gap:10px;margin-bottom:10px}.fila+p,.fila+ul{margin-top:24px}
-@media(max-width:560px){.fila{display:grid}}
+/* a primeira foto grande e as outras menores embaixo; --r e o formato (largura / altura) */
+.mini{--h:170px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:10px}
+.mini button.f{flex:var(--r,1.5) 1 calc(var(--r,1.5)*var(--h));width:auto;max-width:calc(var(--r,1.5)*var(--h)*1.75)}
+.mini img{height:100%;object-fit:cover}
+@media(max-width:560px){.mini{--h:92px;gap:6px;margin-top:6px}.mini button.f{max-width:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 svg{fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
-.carimbo{display:block;width:30px;height:30px;margin:22px 0 0;filter:url(#tremido)}footer .carimbo{width:44px;height:44px;margin:0 0 14px}
+.carimbo{display:block;width:30px;height:30px;margin:22px 0 0;filter:url(#tremido)}
 svg .t{fill:currentColor;stroke:none}svg .c{fill:none}svg .v{fill:var(--sol);stroke:none}
 nav svg text{font:17px "Letra da Atiara",cursive;fill:#fff;stroke:#fff;stroke-width:.5}
 .tinta{filter:url(#tremido)}
@@ -31,10 +34,9 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-
 .rolo figure{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:64px 0 72px;height:100%}.rolo img{width:100%;height:100%;object-fit:contain}
 dialog .b{position:absolute;min-width:44px;min-height:44px;padding:0 16px;font-weight:500;background:#0b0c0f}
 #fechar{top:10px;right:8px}#conta{position:absolute;top:18px;left:16px;font-variant-numeric:tabular-nums}
-#ant{bottom:14px;left:8px}#prox{bottom:14px;right:8px}[aria-disabled=true]{opacity:.4;cursor:default}
+#ant{left:12px}#prox{right:12px}[aria-disabled=true]{opacity:.4;cursor:default}
 
 .lugar{font-size:.9375rem;margin-top:-.4em}
-footer{margin-top:72px;border-top:2px solid;padding-top:20px}footer a{display:inline-block;padding:8px 0}
 
 /* zoom na tela cheia */
 #zoom{bottom:14px;left:50%;transform:translateX(-50%)}
@@ -53,3 +55,19 @@ nav a{position:relative}
 nav .palavra{width:auto;max-width:none;height:1.5em;margin:0 auto;fill:currentColor;stroke:none}
 nav .palavra .sub{fill:none;stroke:currentColor;stroke-width:9;opacity:0}
 nav a:hover .sub,nav a[aria-current] .sub{opacity:1}
+
+/* tela cheia: setas no meio e x para fechar */
+dialog #fechar,dialog .seta{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:50%;background:#0b0c0fb3}
+.seta{top:50%;transform:translateY(-50%)}
+.seta[aria-disabled=true]{opacity:.25}
+.rolo.fixo~.seta{display:none}
+@media(hover:hover){#fechar:hover,.seta:not([aria-disabled=true]):hover{background:#fff;color:#000}}
+
+/* site centralizado (para voltar a esquerda, apague ate o fim) */
+main,header{margin-inline:auto}
+nav{justify-content:center}
+h1,h2,.meio{text-align:center}
+main p,main ul{margin-inline:auto}
+.lugares{list-style:none;padding:0;text-align:center}
+.alta,.carimbo{margin-inline:auto}
+article+article{margin-top:88px}

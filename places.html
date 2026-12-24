@@ -5,11 +5,11 @@ menu: lugares
 permalink: /places/
 ---
 <h1>Places</h1>
-<p>{% if site.posts.size == 0 %}Os primeiros lugares chegam em breve.{% else %}Tudo que está no diário, separado por lugar.{% endif %}</p>
+<p class="meio">{% if site.posts.size == 0 %}Os primeiros lugares chegam em breve.{% else %}Tudo que está no diário, separado por lugar.{% endif %}</p>
 {% assign com = site.posts | where_exp: "p", "p.viagem" | where_exp: "p", "p.lugar" %}{% assign viagens = com | group_by: "viagem" %}
 {% for v in viagens %}<h2{% if forloop.first %} style="margin-top:1.4em"{% endif %}>{{ v.name }}</h2>
 {% assign grupos = v.items | group_by: "lugar" | sort: "name" %}
-<ul>{% for g in grupos %}{% assign ordem = g.items | reverse %}<li><b>{{ g.name }}</b>: {% for p in ordem %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</li>{% endfor %}</ul>
+<ul class="lugares">{% for g in grupos %}{% assign ordem = g.items | reverse %}<li><b>{{ g.name }}</b>: {% for p in ordem %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</li>{% endfor %}</ul>
 {% endfor %}
 {% assign soltos = site.posts | where_exp: "p", "p.lugar" | where_exp: "p", "p.viagem == nil" %}{% if soltos.size > 0 %}<h2>Outros lugares</h2>
-<ul>{% assign grupos = soltos | group_by: "lugar" | sort: "name" %}{% for g in grupos %}<li><b>{{ g.name }}</b>: {% for p in g.items %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</li>{% endfor %}</ul>{% endif %}
+<ul class="lugares">{% assign grupos = soltos | group_by: "lugar" | sort: "name" %}{% for g in grupos %}<li><b>{{ g.name }}</b>: {% for p in g.items %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</li>{% endfor %}</ul>{% endif %}

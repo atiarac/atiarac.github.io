@@ -1,7 +1,7 @@
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-// Em fileiras, cada foto ocupa a largura proporcional ao seu formato
-$$('.fila img:not([width])').forEach(i=>{i.loading='eager';const f=()=>i.parentNode.style.flex=i.naturalWidth/i.naturalHeight;i.complete&&i.naturalWidth?f():i.addEventListener('load',f)});
+// Nas fotos menores, a largura acompanha o formato de cada uma
+$$('.mini img:not([width])').forEach(i=>{i.loading='eager';const f=()=>i.parentNode.style.setProperty('--r',i.naturalWidth/i.naturalHeight);i.complete&&i.naturalWidth?f():i.addEventListener('load',f)});
 const D=$('#luz'),R=$('.rolo');let n=0,k=0,volta;
 // zoom: 1 pixel da foto = 1 pixel da tela; arraste para ver o resto
 const Z=$('#zoom'),fig=()=>R.children[k],real=i=>i.naturalWidth/devicePixelRatio;

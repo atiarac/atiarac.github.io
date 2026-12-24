@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
 <meta name="description" content="{{ site.description | escape }}">
-<link rel="stylesheet" href="{{ '/assets/estilo.css' | relative_url }}?v=6">
+<link rel="stylesheet" href="{{ '/assets/estilo.css' | relative_url }}?v=7">
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/icone.svg' | relative_url }}?v=2">
 </head><body>
 {% include menu.html %}
@@ -11,6 +11,6 @@
 {{ content }}
 </main>
 <dialog id="luz" aria-label="Foto em tela cheia"><div class="rolo" tabindex="-1"></div><span id="conta" role="status"></span>
-<button class="b" id="fechar">Fechar</button><button class="b" id="zoom">Ampliar</button><button class="b" id="ant">Anterior</button><button class="b" id="prox">Próxima</button></dialog>
-<script src="{{ '/assets/site.js' | relative_url }}?v=4"></script>
+<button class="b" id="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button><button class="b" id="zoom">Ampliar</button><button class="b seta" id="ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 4L7 12l8 8"/></svg></button><button class="b seta" id="prox" aria-label="Próxima foto"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></dialog>
+<script src="{{ '/assets/site.js' | relative_url }}?v=5"></script>
 </body></html>

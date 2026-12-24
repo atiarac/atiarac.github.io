@@ -3,13 +3,13 @@ layout: base
 menu: inicio
 ---
 <h1 class="so-leitor">{{ site.title }}</h1>
-<p>{{ site.description }}</p>
+<p class="meio">{{ site.description }}</p>
 {% assign grupos = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
 {% for g in grupos %}{% assign d = g.items[0].date %}{% assign m = d | date: "%-m" | plus: 0 %}
 <h2 id="m{{ g.name }}">{{ site.meses[m] }} {{ d | date: "%Y" }}</h2>
 {% for p in g.items %}<article>
 {% include post.html post=p %}
-<p><b><a href="{{ p.url | relative_url }}">{{ p.title }}</a></b>{% if p.lugar %}, {{ p.lugar }}{% endif %}</p>
+<p class="meio"><b><a href="{{ p.url | relative_url }}">{{ p.title }}</a></b>{% if p.lugar %}, {{ p.lugar }}{% endif %}</p>
 {{ p.content }}
 {% include carimbo.html %}
 </article>
