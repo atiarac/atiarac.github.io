@@ -1,10 +1,10 @@
 ---
 layout: base
-title: Álbuns
+title: Albums
 menu: albuns
-permalink: /albuns/
+permalink: /albums/
 ---
-<h1>Álbuns</h1>
+<h1>Albums</h1>
 {% if site.albuns.size == 0 %}<p>Os primeiros álbuns chegam em breve.</p>{% endif %}
 {% assign lista = site.albuns | sort: "date" | reverse %}{% for a in lista %}
 <h2{% if forloop.first %} style="margin-top:1em"{% endif %}><a href="{{ a.url | relative_url }}">{{ a.title }}</a></h2>

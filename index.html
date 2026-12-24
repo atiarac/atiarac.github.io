@@ -3,7 +3,7 @@ layout: base
 menu: inicio
 ---
 <h1>Diário de viagem</h1>
-<p>{{ site.description }} Para ver só as fotos, vá aos <a href="{{ '/albuns/' | relative_url }}">álbuns</a>.</p>
+<p>{{ site.description }} Para ver só as fotos, vá para <a href="{{ '/albums/' | relative_url }}">albums</a>.</p>
 {% if site.posts.size == 0 %}<p>As primeiras fotos chegam em breve.</p>{% endif %}
 {% assign grupos = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
 <ul>{% for g in grupos %}{% assign d = g.items[0].date %}{% assign m = d | date: "%-m" | plus: 0 %}<li><a href="#m{{ g.name }}">{{ site.meses[m] }} {{ d | date: "%Y" }}</a></li>{% endfor %}</ul>
@@ -13,7 +13,7 @@ menu: inicio
 {% include post.html post=p %}
 <p><b><a href="{{ p.url | relative_url }}">{{ p.title }}</a></b>{% if p.lugar %}, {{ p.lugar }}{% endif %}</p>
 {{ p.content }}
-{% if p.album %}<p><a href="{{ '/albuns/' | append: p.album | append: '/' | relative_url }}">Ver o álbum</a></p>{% endif %}
+{% if p.album %}<p><a href="{{ '/albums/' | append: p.album | append: '/' | relative_url }}">Ver o álbum</a></p>{% endif %}
 {% include carimbo.html %}
 </article>
 {% endfor %}{% endfor %}

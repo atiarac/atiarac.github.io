@@ -11,7 +11,7 @@ permalink: /:year/:month/:title/
 collections:
   albuns:
     output: true
-    permalink: /albuns/:name/
+    permalink: /albums/:name/
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post, menu: inicio }

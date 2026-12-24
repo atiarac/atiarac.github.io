@@ -6,4 +6,4 @@ layout: base
 {% for f in page.fotos %}<div class="foto{% if f.vertical %} alta{% endif %}">{% include foto.html arquivo=f.arquivo alt=f.descricao grupo=page.url %}</div>
 {% if f.texto %}<p>{{ f.texto }}</p>{% endif %}
 {% endfor %}
-<p><a href="{{ '/albuns/' | relative_url }}">Todos os álbuns</a></p>
+<p><a href="{{ '/albums/' | relative_url }}">Todos os álbuns</a></p>

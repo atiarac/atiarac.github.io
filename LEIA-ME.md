@@ -25,4 +25,4 @@ Para ligar a um álbum, acrescente `album: nome-do-arquivo-do-album`.
 Crie `_albuns/nome-do-album.md`, copiando o conteúdo de `modelos/album-exemplo.md`.
 
 Mantenha as aspas no título e na descrição: sem elas, dois-pontos no texto quebram a página.
-O nome do site e a frase de abertura ficam em `_config.yml`. O texto "Sobre" fica em `sobre.md`.
+O nome do site e a frase de abertura ficam em `_config.yml`.
