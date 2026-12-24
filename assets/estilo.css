@@ -47,3 +47,9 @@ footer{margin-top:72px;border-top:2px solid;padding-top:20px}footer a{display:in
 
 /* titulo so para leitores de tela */
 .so-leitor{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* palavras do menu, escritas a mao */
+nav a{position:relative}
+nav .palavra{width:auto;max-width:none;height:1.5em;margin:0 auto;fill:currentColor;stroke:none}
+nav .palavra .sub{fill:none;stroke:currentColor;stroke-width:9;opacity:0}
+nav a:hover .sub,nav a[aria-current] .sub{opacity:1}
