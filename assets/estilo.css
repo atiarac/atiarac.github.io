@@ -35,3 +35,12 @@ dialog .b{position:absolute;min-width:44px;min-height:44px;padding:0 16px;font-w
 
 .lugar{font-size:.9375rem;margin-top:-.4em}
 footer{margin-top:72px;border-top:2px solid;padding-top:20px}footer a{display:inline-block;padding:8px 0}
+
+/* zoom na tela cheia */
+#zoom{bottom:14px;left:50%;transform:translateX(-50%)}
+.rolo img.da{width:auto;height:auto;max-width:100%;max-height:100%;margin:auto;cursor:zoom-in}
+.rolo figure{display:flex}
+.rolo.fixo{overflow:hidden}
+.rolo figure.perto{display:block;padding:0;overflow:auto;overscroll-behavior:contain;cursor:grab;user-select:none;-webkit-user-select:none}
+.rolo figure.perto.arrasta{cursor:grabbing}
+.rolo figure.perto img{max-width:none;max-height:none;margin:0;cursor:inherit}
