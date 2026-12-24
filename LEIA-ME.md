@@ -17,6 +17,7 @@ Escreva aqui.
 ```
 
 Foto em pé: acrescente a linha `vertical: true`. Só texto: apague a linha `foto`.
+Muitas fotos: use `linhas`, com uma lista por fileira, como em `_posts/2026-03-12-as-flores-de-cerejeira.md`.
 Várias fotos lado a lado: no lugar de `foto`, use `fotos: [a.jpg, b.jpg, c.jpg]`.
 Para pôr o post em um ou mais álbuns, acrescente `albuns: [marco-2026, kyoto-2026]`. As fotos do post entram sozinhas em cada álbum.
 

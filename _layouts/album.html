@@ -9,6 +9,7 @@ layout: base
 {% assign ordem = site.posts | reverse %}{% for p in ordem %}{% if p.albuns contains page.slug %}
 {% if p.foto %}<div class="foto{% if p.vertical %} alta{% endif %}">{% include foto.html arquivo=p.foto alt=p.descricao grupo=page.url %}</div>{% endif %}
 {% if p.fotos %}<div class="foto"><div class="fila">{% for f in p.fotos %}{% include foto.html arquivo=f alt=p.descricao grupo=page.url %}{% endfor %}</div></div>{% endif %}
+{% if p.linhas %}<div class="foto">{% for l in p.linhas %}<div class="fila">{% for f in l %}{% assign alt = p.descricoes[f] | default: p.descricao %}{% include foto.html arquivo=f alt=alt grupo=page.url %}{% endfor %}</div>{% endfor %}</div>{% endif %}
 <p><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.lugar %}, {{ p.lugar }}{% endif %}</p>
 {% endif %}{% endfor %}
 <p><a href="{{ '/albums/' | relative_url }}">Todos os álbuns</a></p>

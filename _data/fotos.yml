@@ -1,0 +1,10 @@
+# largura e altura de cada foto da pasta fotos (opcional: evita que a pagina pule enquanto carrega)
+flores-01.jpg: [2400, 1600]
+flores-02.jpg: [2400, 1600]
+flores-03.jpg: [2400, 1600]
+flores-04.jpg: [1600, 2400]
+flores-05.jpg: [2400, 1600]
+flores-06.jpg: [2400, 1474]
+flores-07.jpg: [2400, 1596]
+flores-08.jpg: [2400, 1571]
+kyoto-tower.jpg: [2576, 1570]
