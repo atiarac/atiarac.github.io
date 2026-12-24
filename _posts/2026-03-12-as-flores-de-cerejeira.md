@@ -16,6 +16,6 @@ descricoes:
   flores-07.jpg: "Flores brancas e rosadas abertas em primeiro plano, com a árvore florida ao fundo"
   flores-08.jpg: "Galhos cobertos de flores rosa-claras contra o céu azul"
 lugar: Kyoto
-albuns: [marco-2026, kyoto-2026]
+viagem: "Japão 2026"
 ---
 Não pensei que as veria, mas as vi. Vi em Kyoto, Osaka e Tokyo. Vi rosa e branca. Botões e abertas. O rosa nunca foi tão bonito.

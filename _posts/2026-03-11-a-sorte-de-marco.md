@@ -3,7 +3,7 @@ title: "A sorte de março"
 foto: kyoto-tower.jpg
 descricao: "Atiara, de casaco preto, em uma praça ensolarada de Kyoto, com árvores sem folhas e a Kyoto Tower ao fundo"
 lugar: Kyoto
-albuns: [marco-2026, kyoto-2026]
+viagem: "Japão 2026"
 ---
 O planejamento era um só: ir para o Japão. Quando decidimos buscar as passagens em 01/05/2025, optamos por ir no período que estaria frio e fosse mais barato, o que acabou sendo março. Nós sabíamos que a chance de vermos as flores de cerejeira era mínima, pois normalmente começam a desabrochar em abril, o que torna essa época ainda mais cara pra viajar, então, sem chances. Demoramos algumas horas, mas pronto, passagens compradas para 04/03/2026. Muitos planejamentos não tão planejados assim (porque não gostamos tanto de um grande roteiro apertado) feitos ao longo de 2025 e então, preparativos na última semana de fevereiro para viajarmos na seguinte.
 

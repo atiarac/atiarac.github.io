@@ -3,7 +3,7 @@ title: O sol levou onze minutos para sumir
 foto: mar-1.jpg
 descricao: Sol baixo sobre o mar, com reflexo dourado na água
 lugar: Mar
-albuns: [mar]
+viagem: "Japão 2026"
 ---
 Cheguei à praia achando que já tinha perdido a luz. Sentei mesmo assim, sem tripé, e fiquei contando quanto faltava para ele encostar na água.
 

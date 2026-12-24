@@ -12,6 +12,7 @@ title: "Título do post"
 foto: lisboa-01.jpg
 descricao: "O que aparece na foto"
 lugar: Lisboa
+viagem: "Portugal 2027"
 ---
 Escreva aqui.
 ```
@@ -19,11 +20,7 @@ Escreva aqui.
 Foto em pé: acrescente a linha `vertical: true`. Só texto: apague a linha `foto`.
 Muitas fotos: use `linhas`, com uma lista por fileira, como em `_posts/2026-03-12-as-flores-de-cerejeira.md`.
 Várias fotos lado a lado: no lugar de `foto`, use `fotos: [a.jpg, b.jpg, c.jpg]`.
-Para pôr o post em um ou mais álbuns, acrescente `albuns: [marco-2026, kyoto-2026]`. As fotos do post entram sozinhas em cada álbum.
-
-## Álbum
-
-Crie `_albuns/nome-do-album.md`, copiando `_albuns/kyoto-2026.md`, e troque o título e a data. Para um álbum com fotos escolhidas uma a uma, use `modelos/album-exemplo.md`.
+Em `lugar`, coloque a cidade; em `viagem`, o título do grupo em Places, como `viagem: "Japão 2026"`.
 
 ## Qualidade original
 
