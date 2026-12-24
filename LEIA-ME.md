@@ -18,11 +18,11 @@ Escreva aqui.
 
 Foto em pé: acrescente a linha `vertical: true`. Só texto: apague a linha `foto`.
 Várias fotos lado a lado: no lugar de `foto`, use `fotos: [a.jpg, b.jpg, c.jpg]`.
-Para pôr o post em um ou mais álbuns, acrescente `albuns: [marco-2026, japao-2026]`. As fotos do post entram sozinhas em cada álbum.
+Para pôr o post em um ou mais álbuns, acrescente `albuns: [marco-2026, kyoto-2026]`. As fotos do post entram sozinhas em cada álbum.
 
 ## Álbum
 
-Crie `_albuns/nome-do-album.md`, copiando `_albuns/japao-2026.md`, e troque o título e a data. Para um álbum com fotos escolhidas uma a uma, use `modelos/album-exemplo.md`.
+Crie `_albuns/nome-do-album.md`, copiando `_albuns/kyoto-2026.md`, e troque o título e a data. Para um álbum com fotos escolhidas uma a uma, use `modelos/album-exemplo.md`.
 
 ## Qualidade original
 
