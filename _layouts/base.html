@@ -10,7 +10,6 @@
 <main>
 {{ content }}
 </main>
-<footer>{% include carimbo.html %}<p>{{ site.title }}, {{ site.time | date: "%Y" }}.<br><a href="{{ '/' | relative_url }}">Home</a> | <a href="{{ '/albums/' | relative_url }}">Albums</a> | <a href="{{ '/places/' | relative_url }}">Places</a></p></footer>
 <dialog id="luz" aria-label="Foto em tela cheia"><div class="rolo" tabindex="-1"></div><span id="conta" role="status"></span>
 <button class="b" id="fechar">Fechar</button><button class="b" id="zoom">Ampliar</button><button class="b" id="ant">Anterior</button><button class="b" id="prox">Próxima</button></dialog>
 <script src="{{ '/assets/site.js' | relative_url }}?v=2"></script>
