@@ -2,9 +2,7 @@
 layout: base
 menu: inicio
 ---
-<h1>Diário de viagem</h1>
-<p>{{ site.description }} Para ver só as fotos, vá para <a href="{{ '/albums/' | relative_url }}">albums</a>.</p>
-{% if site.posts.size == 0 %}<p>As primeiras fotos chegam em breve.</p>{% endif %}
+{% if site.posts.size == 0 %}<p>Fotos aleatórias e de viagem, com um pouco de detalhe em texto.</p>{% endif %}
 {% assign grupos = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
 <ul>{% for g in grupos %}{% assign d = g.items[0].date %}{% assign m = d | date: "%-m" | plus: 0 %}<li><a href="#m{{ g.name }}">{{ site.meses[m] }} {{ d | date: "%Y" }}</a></li>{% endfor %}</ul>
 {% for g in grupos %}{% assign d = g.items[0].date %}{% assign m = d | date: "%-m" | plus: 0 %}
