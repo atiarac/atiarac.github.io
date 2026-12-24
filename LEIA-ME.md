@@ -18,11 +18,15 @@ Escreva aqui.
 
 Foto em pé: acrescente a linha `vertical: true`. Só texto: apague a linha `foto`.
 Várias fotos lado a lado: no lugar de `foto`, use `fotos: [a.jpg, b.jpg, c.jpg]`.
-Para ligar a um álbum, acrescente `album: nome-do-arquivo-do-album`.
+Para pôr o post em um ou mais álbuns, acrescente `albuns: [marco-2026, japao-2026]`. As fotos do post entram sozinhas em cada álbum.
 
 ## Álbum
 
-Crie `_albuns/nome-do-album.md`, copiando o conteúdo de `modelos/album-exemplo.md`.
+Crie `_albuns/nome-do-album.md`, copiando `_albuns/japao-2026.md`, e troque o título e a data. Para um álbum com fotos escolhidas uma a uma, use `modelos/album-exemplo.md`.
+
+## Qualidade original
+
+A página usa a foto da pasta `fotos`. Se houver um arquivo com o mesmo nome em `fotos/originais`, ele abre em tela cheia. Limite de 25 MB por arquivo no envio pelo navegador. Tire a localização da foto antes de enviar: o repositório é público.
 
 Mantenha as aspas no título e na descrição: sem elas, dois-pontos no texto quebram a página.
 O nome do site e a frase de abertura ficam em `_config.yml`.

@@ -7,7 +7,7 @@ const pinta=()=>{$('#conta').textContent=n>1?`${k+1} de ${n}`:'';$('#ant').hidde
 const vai=(i,b)=>{if(i<0||i>=n)return;R.scrollTo({left:i*R.clientWidth,behavior:b||(matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth')});k=i;pinta()};
 document.addEventListener('click',e=>{const b=e.target.closest('button.f');if(!b)return;
  const g=$$('button.f').filter(x=>x.dataset.g===b.dataset.g);volta=b;n=g.length;
- R.replaceChildren(...g.map(x=>{const f=document.createElement('figure'),o=x.querySelector('img'),i=new Image();i.alt=o.alt;i.src=o.src;f.append(i);return f}));
+ R.replaceChildren(...g.map(x=>{const f=document.createElement('figure'),o=x.querySelector('img'),i=new Image();i.alt=o.alt;i.src=x.dataset.original||o.src;f.append(i);return f}));
  D.showModal();vai(g.indexOf(b),'instant');$('#fechar').focus()});
 R.addEventListener('scrollend',()=>{k=Math.round(R.scrollLeft/R.clientWidth);pinta()});
 $('#ant').onclick=()=>vai(k-1);$('#prox').onclick=()=>vai(k+1);$('#fechar').onclick=()=>D.close();

@@ -13,7 +13,7 @@ menu: inicio
 {% include post.html post=p %}
 <p><b><a href="{{ p.url | relative_url }}">{{ p.title }}</a></b>{% if p.lugar %}, {{ p.lugar }}{% endif %}</p>
 {{ p.content }}
-{% if p.album %}<p><a href="{{ '/albums/' | append: p.album | append: '/' | relative_url }}">Ver o álbum</a></p>{% endif %}
+{% include albuns-do-post.html post=p %}
 {% include carimbo.html %}
 </article>
 {% endfor %}{% endfor %}

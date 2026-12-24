@@ -1,0 +1,1 @@
+{% if include.post.albuns %}<p>Álbuns: {% for s in include.post.albuns %}{% assign a = site.albuns | where: "slug", s | first %}{% if a %}<a href="{{ a.url | relative_url }}">{{ a.title }}</a>{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}</p>{% endif %}

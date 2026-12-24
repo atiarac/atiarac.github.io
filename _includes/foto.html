@@ -1,1 +1,1 @@
-<button class="f" data-g="{{ include.grupo }}"><img loading="lazy" src="{{ '/fotos/' | append: include.arquivo | relative_url }}" alt="{{ include.alt | default: 'Foto' | escape }}"></button>
+{% assign cam = '/fotos/originais/' | append: include.arquivo %}{% assign ori = site.static_files | where: "path", cam | first %}<button class="f" data-g="{{ include.grupo }}"{% if ori %} data-original="{{ cam | relative_url }}"{% endif %}><img loading="lazy" src="{{ '/fotos/' | append: include.arquivo | relative_url }}" alt="{{ include.alt | default: 'Foto' | escape }}"></button>
